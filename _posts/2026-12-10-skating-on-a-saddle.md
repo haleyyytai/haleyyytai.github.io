@@ -6,6 +6,11 @@ tags: [essay]
 writing: true
 ---
 
+<p style="text-align: center;">
+  <img src="/images/writing/saddle-point.png" alt="Beautiful Saddle Point, by Andrew Ng" style="width: 70%; margin-bottom: 6px;"><br>
+  <em>Beautiful Saddle Point, by Andrew Ng</em>
+</p>
+
 我在本科毕业的时候，最大的愿望就是不想搬家。叫我留在蒙特利尔吧。没有如愿。<br>
 研究生毕业的时候，最大的愿望就是叫我留在纽约吧，最好把我的室友也留下陪我，让我和这个繁华的小岛再对视五年，然后相看两厌吧。搬走时我可以潇洒地宣布纽约不过如此。然而我的愿望又是没有达成。<br>
 什么时候让我过上平淡如水，一成不变的生活？
@@ -40,9 +45,6 @@ writing: true
 
 “赋予他真正的性格”，<br>
 我爱的生活可以不在眼前，可以不能重来，但是我对生活的爱决定永远不死。
-
-![Beautiful Saddle Point, by Andrew Ng](/images/writing/saddle-point.png)
-*Beautiful Saddle Point, by Andrew Ng*
 
 我想很多事情是可以做 gradient-based optimization 的，没有什么非做不可的艰难决定，也没有什么一下子就要蒙受的重大损失。你可以自由地在鞍部溜冰。如果你的人生恰好是个 minimax problem，那么鞍点或许就是你的答案，你可以成为一个鞍部花滑运动员。又或者滑了几天，就找到了你命中注定的 change point。
 
