@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "在鞍部溜冰"
-description: "什么时候让我过上平淡如水，一成不变的生活？"
+description: "如果你的人生恰好是个 minimax problem，那么鞍点或许就是你的答案，你可以成为一个鞍部花滑运动员。"
 tags: [essay]
 writing: true
 ---
