@@ -8,7 +8,7 @@ writing: true
 
 <p style="text-align: center;">
   <img src="/images/writing/saddle-point.png" alt="Beautiful Saddle Point, by Andrew Ng" style="width: 70%; margin-bottom: 6px;"><br>
-  <em>Beautiful Saddle Point, by Andrew Ng</em>
+  <em>Beautiful Saddle Point, by <a href="https://en.wikipedia.org/wiki/Andrew_Ng">Andrew Ng</a></em>
 </p>
 
 我在本科毕业的时候，最大的愿望就是不想搬家。叫我留在蒙特利尔吧。没有如愿。<br>
